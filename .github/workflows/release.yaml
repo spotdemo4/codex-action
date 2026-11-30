@@ -19,7 +19,7 @@ jobs:
       contents: write
     steps:
       - name: Initialize
-        uses: spotdemo4/nix-init@1501959c395e5bc6d66e87c7b84d1816c1b365bd # v1.73.0
+        uses: spotdemo4/nix-init@572569d9aa135d0d439a0b07cb819a0f4862c380 # v1.83.0
         with:
           shell: release
 
