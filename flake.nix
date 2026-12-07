@@ -93,7 +93,7 @@
           default = pkgs.buildNpmPackage (
             final: with pkgs.lib; {
               pname = "codex-action";
-              version = "0.5.14";
+              version = "0.5.15";
 
               src = fileset.toSource {
                 root = ./.;
