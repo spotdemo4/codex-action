@@ -8,7 +8,7 @@ import {
   type ToolArchiveExecutableSpec,
 } from "../tool-archive.ts";
 
-export const CODEX_VERSION = "0.177.3";
+export const CODEX_VERSION = "0.177.4";
 
 export async function resolveCodexExecutable(): Promise<string> {
   if (process.env.CODEX_PATH) {
