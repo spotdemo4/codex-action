@@ -23,7 +23,7 @@
     "@actions/github": "^9.1.1",
     "@actions/tool-cache": "^4.0.0",
     "@openai/codex-sdk": "^0.180.0",
-    "libsodium-wrappers": "^0.8.4"
+    "libsodium-wrappers": "^0.9.0"
   },
   "devDependencies": {
     "@tsconfig/node-ts": "^23.6.5",
